@@ -1,0 +1,58 @@
+
+
+h1 {
+    color: #1e3a8a !important; /* A deep professional blue */
+    font-weight: 700;
+}
+
+.stApp {
+    background-color: #f8fafc;
+    color: #1f2937;
+    font-family: Segoe UI, sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #f0f2f6;
+}
+
+/* Sidebar Text Color */
+[data-testid="stSidebar"] .stText, 
+[data-testid="stSidebar"] label, 
+[data-testid="stSidebar"] h1, 
+[data-testid="stSidebar"] h2, 
+[data-testid="stSidebar"] h3, 
+[data-testid="stSidebar"] p {
+    color: #000000 !important;
+}
+
+
+[data-testid="stSidebar"] .stButton button {
+    background-color: #ffcccb !important;
+    color: white !important;
+}
+
+div[data-testid="metric-container"] {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+}
+button {
+    background-color: #00AAFF !important;
+    color: white !important;
+    border-radius: 8px !important;
+    padding: 8px 16px !important;
+  
+}
+
+
+.stPlotlyChart {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+
+

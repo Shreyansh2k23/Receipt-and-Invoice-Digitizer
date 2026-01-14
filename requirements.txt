@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+opencv-python
+pillow
+google-generativeai
+plotly
+pdf2image
+transformers
+torch
