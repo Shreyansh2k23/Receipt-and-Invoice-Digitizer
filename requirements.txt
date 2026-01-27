@@ -8,3 +8,5 @@ plotly
 pdf2image
 transformers
 torch
+hashlib
+re
